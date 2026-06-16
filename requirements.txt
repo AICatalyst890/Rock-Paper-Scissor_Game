@@ -1,0 +1,1 @@
+# No Python or Node dependencies required for this static HTML/CSS/JavaScript project
